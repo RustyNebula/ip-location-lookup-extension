@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IP & Location Lookup</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>IP & Location Lookup</h1>
+    </header>
+
+    <div id="content">
+      <div class="info-section">
+        <div class="label">🌐 Domain</div>
+        <div id="hostname" class="value loading">Loading...</div>
+      </div>
+
+      <div class="info-section">
+        <div class="label">📍 IP Address</div>
+        <div id="ip-address" class="value loading">Loading...</div>
+      </div>
+
+      <div class="info-section">
+        <div class="label">📊 Location & Network</div>
+        <div id="location-info" class="value loading">Waiting for IP...</div>
+      </div>
+    </div>
+
+    <div id="error-container" class="error-container hidden">
+      <div class="error-icon">⚠️</div>
+      <div id="error-message" class="error-message"></div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
