@@ -25,7 +25,7 @@ The extension displays information in a clean popup:
 
 1. **Clone this repository**:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/ip-location-lookup-extension.git
+   git clone https://github.com/RustyNebula/ip-location-lookup-extension.git
    cd ip-location-lookup-extension
    ```
 
@@ -148,8 +148,4 @@ MIT License - see [LICENSE](LICENSE) file for details
 
 ## Support
 
-If you encounter any issues or have questions, please [open an issue](https://github.com/YOUR_USERNAME/ip-location-lookup-extension/issues) on GitHub.
-
----
-
-**Note**: Remember to replace `YOUR_USERNAME` with your actual GitHub username in the URLs above.
+If you encounter any issues or have questions, please [open an issue](https://github.com/RustyNebula/ip-location-lookup-extension/issues) on GitHub.
